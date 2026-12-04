@@ -2,14 +2,14 @@
 
 # Jovani Gomez Garcia
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desarrollador+Back-end+Java+%7C+APIs+%26+Cloud;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+PostgreSQL+%E2%80%A2+Python" alt="Desarrollador Back-end Java" />
+<a href="#-sobre-mí"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desarrollador+Back-end+Java+%7C+APIs+%26+Cloud;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+PostgreSQL+%E2%80%A2+Python" alt="Desarrollador Back-end Java" /></a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/jovanigg/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/static/v1?label=&message=Conectar%20en%20LinkedIn%20%E2%86%97&color=0A66C2&style=for-the-badge" alt="Conectar en LinkedIn" />
 </a>
-<img src="https://img.shields.io/static/v1?label=DISPONIBLE&message=Back-end%20Java&color=10B981&style=for-the-badge" alt="Disponible Back-end Java" />
+<a href="#-sobre-mí"><img src="https://img.shields.io/static/v1?label=DISPONIBLE&message=Back-end%20Java&color=10B981&style=for-the-badge" alt="Disponible Back-end Java" /></a>
 
 </div>
 
@@ -30,7 +30,7 @@ Desarrollador de software con **+4 años de experiencia** construyendo aplicacio
 
 <div align="center">
 
-[![Stack](https://skillicons.dev/icons?i=java,python,docker,kubernetes,gcp,postgres,angular,ts,bootstrap,git,linux&theme=dark)](https://github.com/jobs-garcia)
+<a href="#-stack-tecnológico"><img src="https://skillicons.dev/icons?i=java,python,docker,kubernetes,gcp,postgres,angular,ts,bootstrap,git,linux&theme=dark" alt="Stack Tecnológico" /></a>
 
 </div>
 
